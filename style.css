@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Readex+Pro:wght@160..700&display=swap');
+
+body{
+    font-family: "Inter", sans-serif;
+    margin: 0 auto;
+}
+header{
+    height: 10vh;
+    background-color: white;
+}
+.container{
+    width: 1180px;
+    margin: 0 auto;
+}
+
+.hi{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    margin-right: 30px;
+    text-transform: uppercase;
+    
+}
+.i {
+    display:flex;
+    justify-content: space-between;
+    background-color: #DCE5E2;
+    height: 450px;
+    border-radius: 50px;
+    
+
+}
+.itxt{
+    padding-top: 91px;
+    margin-left: 84px;
+
+
+}
+h1{
+    font-size: 40px;
+    width: 520px;
+}
+.itxt button{
+    padding: 14px 59px;
+    border-radius: 20px;
+    background-color: #DCE5E2;
+}
+.tovary__title {
+    text-align: center;
+    font-size: 30px;
+}
+.tovary__items {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.tovary__img {
+    object-fit: cover;
+    height: 205px;
+    width: 205px;
+}
+.tovary__name{
+    font-weight: 700;
+}
+.cta{
+    display: flex;
+    flex-direction: column;
+    background-color: #DCE5E2;
+    align-items: center;
+    margin-top: 66px;
+    border-radius: 30px;
+    height: 450px;
+    
+}
+.cta_title{
+    font-size: 42px;
+    width: 340px;
+    margin-top: 47px;
+    text-align: center;
+}
+.cta_img{
+    margin-top: 29px;
+}
+.tel{
+    padding: 0.5em;
+    border-radius: 15px 0 0 15px;
+    color: black;
+    background-color:#DCE5E2 ;
+}
+.button{
+    padding: 0.5em;
+    border-radius: 0 15px 15px 0;
+    color: white;
+    background-color: black;
+    margin-left: -5px;
+}
+.cta_callme{
+    margin-top: 26.55px;
+    
+}
+footer{
+    background-color: #F8F9FA;
+    margin-top: 45px;
+    
+}
+.footer_inner{
+    display: flex;
+
+}
+.footer_logo{
+    width: 50px;
+    height: 50px;
+    margin-top: 20px;
+   
+}
+.site-map{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 50px;
+
+}
+.column{
+    display: flex;
+    flex-direction: column;
+    margin-left: 200px;
+
+}
+.column_title{
+    font-size: 20px;
+    
+}
+.column_links{
+    display: flex;
+    flex-direction: column;
+
+}
+.column_link{
+    margin-top: 10px;
+    color: black;
+    font-size: medium;
+}
+a {
+    text-decoration: none;
+}
